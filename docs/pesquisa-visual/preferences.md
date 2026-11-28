@@ -104,3 +104,29 @@ Ela avaliou cinco telas completas ([demos](https://claude.ai/artifact/DUZDEpAaCm
 | A06      | Sem conflito: a constelação que ela sugeriu é pequena e fixa, não é alvo em movimento                                | manter hipótese      |
 
 Aplicado na **versão 2** das demos: cards da tela 3 com figuras ASCII animadas, barra com nome e atalhos destacados, pato em pixel, console e "quack? tente ~", lista no celular, constelação pequena no topo e três opções de tipografia para nome e frase (pontos, tamanhos mistos, serifa).
+
+## 8. Rodada da versão 2 (28/11/2026)
+
+Ela comentou a versão 2 das demos. Favorita: versão 2. Tipografia escolhida para nome e frase: **serifa**.
+
+### Declaradas nesta rodada
+
+| ID  | O que ela disse ou escolheu                                                                                                            | Parte       |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| D17 | Atalho no formato "[p] projetos". Sem linha embaixo do atalho, só destaque visual                                                      | atalhos     |
+| D18 | Constelação: posição e planetas bons. Quer **fundo de estrelas** parecido com o site de hoje, alguma animação e uma luz de fundo suave | constelação |
+| D19 | Arte ASCII: a ideia é boa, mas deve ser **mais delicada**. Os caracteres de fundo e as animações ficam                                 | figuras     |
+| D20 | A composição dos cards é bonita. O card do pato deve ter um **pato em pixel** bonito, detalhado e ao mesmo tempo clean                 | cards       |
+| D21 | Tentar encaixar patos nos cards de pesquisa e sobre                                                                                    | seções      |
+| D22 | No celular, a constelação fica centralizada                                                                                            | celular     |
+| D23 | Tipografia do nome e da frase: serifa                                                                                                  | tipografia  |
+
+### Efeito nas hipóteses (proposta, a validar)
+
+| Hipótese | Efeito                                                                                                      | Proposta            |
+| -------- | ----------------------------------------------------------------------------------------------------------- | ------------------- |
+| H04      | Reforçada de novo: arte detalhada (pato em pixel) dentro de interface limpa (D20); delicadeza na arte (D19) | mover para validada |
+| A02      | Sem conflito direto: ela pediu animação e luz de fundo, mas "suave". Brilho pulsante forte segue em aberto  | manter hipótese     |
+| L05      | Precisada: traço do ASCII deve ser leve (D19), mas não fino a ponto de sumir (A05)                          | manter hipótese     |
+
+Aplicado na **versão 3** das demos: atalhos "[p] projetos" com fundo destacado e sem sublinhado; constelação com campo de estrelas em caracteres que piscam, luz radial suave, linhas pontilhadas que fluem e uma lua em órbita (parada com movimento reduzido); ASCII com rampa mais leve (" .·:;+\*") e peso 300; pato em pixel 20x16 no card da Fig. 0; patinhos com lupa (pesquisa) e coração (sobre); serifa como padrão.
