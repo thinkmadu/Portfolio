@@ -16,6 +16,7 @@ O que a Madu não gosta, ou o que tudo indica que ela evitaria. Mesmas regras de
 | A10 | Sublinhado embaixo do atalho na barra                                                        | DM: "sem linha embaixo do atalho, só destaque visual" (versão 2)                                                                                                                                                  | alta                | declarado |
 | A11 | Arte ASCII pesada (caracteres densos como # % @, ponto central forte)                        | DM: "deve ser mais delicada" (versão 2)                                                                                                                                                                           | média               | hipótese  |
 | A12 | Rótulo central da constelação piscando                                                       | DM: "o ajuste não deve piscar, ele fica estático" (versão 3)                                                                                                                                                      | alta                | declarado |
+| A13 | Sublinhado em links de contato no rodapé                                                     | DM: "tirar sublinhado dos elementos de contato no footer" (versão 4)                                                                                                                                              | alta                | declarado |
 
 ## Pergunta aberta
 

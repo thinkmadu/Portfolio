@@ -155,3 +155,16 @@ Ela comentou a versão 3 e mandou um print de como quer o destaque do atalho.
 | A06      | Sem conflito: os cards entram uma vez ao rolar e depois ficam parados                                         | manter hipótese |
 
 Aplicado na **versão 4** das demos: figuras ASCII desenhadas com `/ \ | - _` conforme a direção da curva, numa grade de 48x24, que se desenham sozinhas quando entram na tela; "(ajustes)" e o ponto central parados; atalho "[p]" em caixa azul escura com texto azul claro, sem fundo no link; abertura com frase, constelação maior e céu de estrelas ocupando a tela, com "role para ver os projetos" e cards que sobem em sequência ao rolar (tudo parado com movimento reduzido). Os patos seguem os da versão 3 até chegar o repositório.
+
+## 10. Rodada da versão 4 (28/11/2026)
+
+### Declaradas nesta rodada
+
+| ID  | O que ela disse ou escolheu                                                                                   | Parte   |
+| --- | ------------------------------------------------------------------------------------------------------------- | ------- |
+| D30 | O fundo de estrelas da constelação se repete na página toda, de forma mais discreta                           | fundo   |
+| D31 | Quer estilos diferentes de arte para os cards, para escolher                                                  | figuras |
+| D32 | Os patos seguem o método de pixel art 16-bit de [kirupa/pixelperfect](https://github.com/kirupa/pixelperfect) | patos   |
+| D33 | Contatos do rodapé sem sublinhado                                                                             | rodapé  |
+
+Aplicado na **versão 5** das demos: céu de caracteres em três camadas bem apagadas atrás da página inteira, com poucas estrelas piscando; seletor "Arte dos cards" com quatro estilos (desenho ASCII, pontilhado, constelação, pixel), gravado em `escolha/arte`; patos novos desenhados pelo método do repositório (ver [patos.md](patos.md)); contatos do rodapé sem sublinhado.
