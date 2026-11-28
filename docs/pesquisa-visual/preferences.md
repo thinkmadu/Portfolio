@@ -168,3 +168,12 @@ Aplicado na **versão 4** das demos: figuras ASCII desenhadas com `/ \ | - _` co
 | D33 | Contatos do rodapé sem sublinhado                                                                             | rodapé  |
 
 Aplicado na **versão 5** das demos: céu de caracteres em três camadas bem apagadas atrás da página inteira, com poucas estrelas piscando; seletor "Arte dos cards" com quatro estilos (desenho ASCII, pontilhado, constelação, pixel), gravado em `escolha/arte`; patos novos desenhados pelo método do repositório (ver [patos.md](patos.md)); contatos do rodapé sem sublinhado.
+
+## 11. Rodada da versão 5 (28/11/2026)
+
+| ID  | O que ela disse ou escolheu                                                                                         | Parte   |
+| --- | ------------------------------------------------------------------------------------------------------------------- | ------- |
+| D34 | Quer usar **dithering** ou **halftone** na arte dos cards; pediu prévias                                            | figuras |
+| D35 | Os patos são pixel art (leitura: o pato da Fig. 0 e os das seções ficam em pixel, seja qual for o estilo dos cards) | patos   |
+
+Aplicado na versão 5 das demos: quatro estilos novos no seletor "Arte dos cards", todos animados e com a figura se desenhando ao entrar na tela. **Dithering (Bayer)** usa uma matriz 4x4 de limiar fixo, que dá textura em grade. **Dithering (Atkinson)** espalha o erro para os vizinhos, como no Mac clássico, e deixa o traço limpo, quase sem meio-tom. **Halftone (pontos)** usa círculos que crescem com a intensidade, em grade intercalada. **Halftone (linhas)** usa linhas horizontais que engrossam com a intensidade. As quatro leem a mesma imagem de base: a curva da figura com um brilho suave em volta.
