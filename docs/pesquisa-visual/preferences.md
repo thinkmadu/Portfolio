@@ -130,3 +130,28 @@ Ela comentou a versão 2 das demos. Favorita: versão 2. Tipografia escolhida pa
 | L05      | Precisada: traço do ASCII deve ser leve (D19), mas não fino a ponto de sumir (A05)                          | manter hipótese     |
 
 Aplicado na **versão 3** das demos: atalhos "[p] projetos" com fundo destacado e sem sublinhado; constelação com campo de estrelas em caracteres que piscam, luz radial suave, linhas pontilhadas que fluem e uma lua em órbita (parada com movimento reduzido); ASCII com rampa mais leve (" .·:;+\*") e peso 300; pato em pixel 20x16 no card da Fig. 0; patinhos com lupa (pesquisa) e coração (sobre); serifa como padrão.
+
+## 9. Rodada da versão 3 (28/11/2026)
+
+Ela comentou a versão 3 e mandou um print de como quer o destaque do atalho.
+
+### Declaradas nesta rodada
+
+| ID  | O que ela disse ou escolheu                                                                                       | Parte       |
+| --- | ----------------------------------------------------------------------------------------------------------------- | ----------- |
+| D24 | Ficam: pato e nome na barra de cima, fundo de estrelas da constelação no topo, composição dos cards               | geral       |
+| D25 | ASCII ainda mais delicado: "quase se assemelhe a um desenho"                                                      | figuras     |
+| D26 | Na constelação, "(ajustes)" não pisca: fica parado                                                                | constelação |
+| D27 | A arte dos patos vai ser gerada com ajuda de um repositório (link ainda não enviado)                              | patos       |
+| D28 | Destaque do atalho como no print: "[p]" com colchetes dentro de uma caixa de fundo azul escuro e texto azul claro | atalhos     |
+| D29 | Ideia: página inicial só com a frase e a constelação; ao rolar, uma animação leva até os cards                    | estrutura   |
+
+### Efeito nas hipóteses (proposta, a validar)
+
+| Hipótese | Efeito                                                                                                        | Proposta        |
+| -------- | ------------------------------------------------------------------------------------------------------------- | --------------- |
+| H03      | Precisada de novo: o ASCII que agrada é traço de desenho (caractere que segue a direção da linha), não mancha | reescrever      |
+| A02      | Reforçada em parte: o rótulo central piscando incomodou (D26). Movimento bom é o lento e de fundo             | manter hipótese |
+| A06      | Sem conflito: os cards entram uma vez ao rolar e depois ficam parados                                         | manter hipótese |
+
+Aplicado na **versão 4** das demos: figuras ASCII desenhadas com `/ \ | - _` conforme a direção da curva, numa grade de 48x24, que se desenham sozinhas quando entram na tela; "(ajustes)" e o ponto central parados; atalho "[p]" em caixa azul escura com texto azul claro, sem fundo no link; abertura com frase, constelação maior e céu de estrelas ocupando a tela, com "role para ver os projetos" e cards que sobem em sequência ao rolar (tudo parado com movimento reduzido). Os patos seguem os da versão 3 até chegar o repositório.

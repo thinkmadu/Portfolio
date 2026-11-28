@@ -15,6 +15,7 @@ O que a Madu não gosta, ou o que tudo indica que ela evitaria. Mesmas regras de
 | A09 | Arte ASCII simples e parada                                                                  | DM: na tela 2, "a aparência dessa arte não me agradou (poderia ser uma animação/arte mais elaborada)"                                                                                                             | média               | hipótese  |
 | A10 | Sublinhado embaixo do atalho na barra                                                        | DM: "sem linha embaixo do atalho, só destaque visual" (versão 2)                                                                                                                                                  | alta                | declarado |
 | A11 | Arte ASCII pesada (caracteres densos como # % @, ponto central forte)                        | DM: "deve ser mais delicada" (versão 2)                                                                                                                                                                           | média               | hipótese  |
+| A12 | Rótulo central da constelação piscando                                                       | DM: "o ajuste não deve piscar, ele fica estático" (versão 3)                                                                                                                                                      | alta                | declarado |
 
 ## Pergunta aberta
 
