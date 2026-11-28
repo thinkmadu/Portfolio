@@ -175,5 +175,8 @@ Aplicado na **versão 5** das demos: céu de caracteres em três camadas bem apa
 | --- | ------------------------------------------------------------------------------------------------------------------- | ------- |
 | D34 | Quer usar **dithering** ou **halftone** na arte dos cards; pediu prévias                                            | figuras |
 | D35 | Os patos são pixel art (leitura: o pato da Fig. 0 e os das seções ficam em pixel, seja qual for o estilo dos cards) | patos   |
+| D36 | Escolheu **halftone (pontos)** para os cards e marcou a versão 5 como favorita. Pediu cores mais suaves             | figuras |
 
 Aplicado na versão 5 das demos: quatro estilos novos no seletor "Arte dos cards", todos animados e com a figura se desenhando ao entrar na tela. **Dithering (Bayer)** usa uma matriz 4x4 de limiar fixo, que dá textura em grade. **Dithering (Atkinson)** espalha o erro para os vizinhos, como no Mac clássico, e deixa o traço limpo, quase sem meio-tom. **Halftone (pontos)** usa círculos que crescem com a intensidade, em grade intercalada. **Halftone (linhas)** usa linhas horizontais que engrossam com a intensidade. As quatro leem a mesma imagem de base: a curva da figura com um brilho suave em volta.
+
+Depois da escolha (D36): o halftone ganhou quatro opções de cor, gravadas em `escolha/corHalftone`. São elas: lavanda suave, azul suave, névoa (cinza lavanda) e a de antes. Nas três suaves, cada pato de cor fica num tom só, e a força do ponto vem do tamanho e da opacidade, sem branco nem mistura de azul com roxo.
