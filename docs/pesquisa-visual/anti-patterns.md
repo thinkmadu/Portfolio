@@ -11,6 +11,10 @@ O que a Madu não gosta, ou o que tudo indica que ela evitaria. Mesmas regras de
 | A05 | Traço fino demais para ler                                                                   | F: "traços muito finos"                                                                                                                                                                                           | baixa               | hipótese  |
 | A06 | Alvo clicável que se move sozinho                                                            | I: princípio de usabilidade; nenhuma referência usa. Ela nunca reclamou disso                                                                                                                                     | baixa               | hipótese  |
 
+| A07 | Ícone e personagem em traço de contorno (o pato em linha) | DM: "o ícone de pato não é bonito" (tela 3); o pato em pixel agradou | alta (para o pato) | declarado |
+| A08 | Terminal como estrutura da página inteira (barra, rótulos e seções todos em modo terminal) | DM: não gostou das telas 2 e 4 | média | hipótese |
+| A09 | Arte ASCII simples e parada | DM: na tela 2, "a aparência dessa arte não me agradou (poderia ser uma animação/arte mais elaborada)" | média | hipótese |
+
 ## Pergunta aberta
 
 A02 é a mais útil de confirmar agora: se ela considera o brilho pulsante dos planetas "chamativo", resolver o antipadrão também resolve a maior pendência de desempenho do site.

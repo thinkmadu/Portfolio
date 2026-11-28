@@ -73,3 +73,34 @@ Critérios mensuráveis tirados das referências. Cada um pode ser conferido num
 ## 6. Como validar
 
 Para cada hipótese, a forma mais barata de testar é mostrar duas versões da mesma tela que só diferem nela. Prioridade: H02 (decide se o terminal fica), H04 e L05 (decidem o nível de detalhe), H05 (decide a paleta).
+
+## 7. Rodada de demos (28/11/2026)
+
+Ela avaliou cinco telas completas ([demos](https://claude.ai/artifact/DUZDEpAaCmJGtydp8f1VZG), artifact privado) e deixou reação e comentário. Código de evidência novo: **DM** (comentário nas demos).
+
+### Declaradas nesta rodada
+
+| ID  | O que ela disse ou escolheu                                                                                                     | Tela    |
+| --- | ------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| D09 | Favorita: caderno de figuras. "Gostei de toda a tela": composição dos cards e animação ao passar o mouse                        | 3       |
+| D10 | Quer **arte ASCII** (como nas referências) no lugar das figuras desenhadas em linha, com uma animação parecida                  | 3       |
+| D11 | A tipografia do nome e da frase pode ser diferente, para dar destaque                                                           | 3       |
+| D12 | O pato em traço "não é bonito"; o **pato em pixel** agradou                                                                     | 3 e 1   |
+| D13 | Gostou do nome na barra de cima, dos **atalhos destacados** na barra e dos contatos no rodapé                                   | 1       |
+| D14 | A ideia de arte ASCII no topo é boa, mas aquela arte não agradou: pede arte ou animação mais elaborada. "quack? tente ~" é fofo | 2       |
+| D15 | Não gostou das telas com terminal como estrutura (2 e 4; a 4 é "nada extraordinário"). A listagem da 5 serve para o celular     | 2, 4, 5 |
+| D16 | Sugestão: a constelação atual, pequena, no topo "só pra dar um charme", e o conteúdo estruturado no scroll                      | geral   |
+
+### Efeito nas hipóteses (proposta, a validar)
+
+| Hipótese | Efeito                                                                                                               | Proposta             |
+| -------- | -------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| H02      | Reforçada e precisada: ASCII, atalhos e console agradam (D10, D13, D14); terminal como estrutura da página não (D15) | mover para validada  |
+| H03      | Refinada: a arte gerada que agrada é **ASCII**, não figura em traço (D10)                                            | reescrever e validar |
+| H04      | Reforçada: aceita a interface contida da tela 3 e pede arte mais elaborada (D09, D14)                                | mover para validada  |
+| H05      | Reforçada: a favorita é preta com azul e roxo (D09)                                                                  | mover para validada  |
+| I04      | Reforçada: atalhos destacados na barra (D13)                                                                         | mover para validada  |
+| L05      | Precisada: ornamento de traço fino no pato foi rejeitado (D12); pixel funciona                                       | manter hipótese      |
+| A06      | Sem conflito: a constelação que ela sugeriu é pequena e fixa, não é alvo em movimento                                | manter hipótese      |
+
+Aplicado na **versão 2** das demos: cards da tela 3 com figuras ASCII animadas, barra com nome e atalhos destacados, pato em pixel, console e "quack? tente ~", lista no celular, constelação pequena no topo e três opções de tipografia para nome e frase (pontos, tamanhos mistos, serifa).
